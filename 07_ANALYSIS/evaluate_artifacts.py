@@ -36,6 +36,7 @@ import pandas as pd
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GT = os.path.join(BASE, "02_GROUND_TRUTH", "registry_expected.csv")
 OUT = os.path.join(BASE, "07_ANALYSIS", "registry_item_results.csv")
+DIS_OUT = os.path.join(BASE, "07_ANALYSIS", "tool_disagreement.csv")
 FIELDS = ["artifact_id", "category", "hive_file", "tool", "key_found", "value_found",
           "value_match", "timestamp_found", "timestamp_match", "parser_error",
           "classification", "notes"]
@@ -281,7 +282,7 @@ def main():
     pair = a[["category", "hive_file", "classification"]].join(
         b[["classification"]], rsuffix="_pyreg").rename(columns={"classification": "classification_regipy"})
     dis = pair[pair["classification_regipy"] != pair["classification_pyreg"]].reset_index()
-    dis.to_csv(os.path.join(BASE, "07_ANALYSIS", "tool_disagreement.csv"), index=False)
+    dis.to_csv(DIS_OUT, index=False)
     print(f"\nDisagreement klasifikasi: {len(dis)} dari {len(pair)} artifact")
     print(dis.to_string(index=False))
 

@@ -9,3 +9,5 @@ E004,01_BASELINE/cfreds-2017-winreg_ugrd-mr.7z,37926,e071c76d0b4cb85ea64c41a8b91
 E004-W1,03_WORKING_COPY/ugrd-mr/,104510936,match YES,copy of E004,2026-10-28 11:50,working copy
 E005,02_GROUND_TRUTH/cfreds-2017-winreg.pdf,1854543,c6b72da66986d396af75d45044e677f7256ecfb8afc514be8a74571e56d0d9f3,NIST CFReDS Portal,2026-10-28 11:48,baseline
 
+GT-01,02_GROUND_TRUTH/registry_expected.csv,11173,e891584390fd2ce74f72218afc37e6bb531d70c7baadd7a0a8b50ae985e3c8fe,DF04 catalog (NIST PDF + output python-registry; lihat AMD-01),2026-10-28 12:18,ground truth v1 (preregistered; digantikan GT-02)
+GT-02,02_GROUND_TRUTH/registry_expected_v2.csv,33076,194f2c54bd173b4d670613414b349f5e9fc505cc9d7dfd588293f076f92b772f,derived from E005 + NIST .hive.txt (E003/E004),2026-12-01 11:26,ground truth v2 (amandemen AMD-01)

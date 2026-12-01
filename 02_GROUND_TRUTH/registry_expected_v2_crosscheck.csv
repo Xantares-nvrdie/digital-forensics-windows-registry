@@ -1,0 +1,48 @@
+artifact_id,hive_file,expected_status,encoding,found_in_hive_bytes,occurrences,catatan
+REG-N-001,[nr]-01-1_v15.hive,ACTIVE,bytes,1,1,
+REG-N-002,[nr]-01-1_v15.hive,ACTIVE,utf16,1,1,
+REG-N-003,[nr]-01-1_v15.hive,ACTIVE,utf16,1,1,
+REG-N-004,[nr]-01-1_v15.hive,ACTIVE,bytes,1,1,
+REG-N-005,[nr]-01-1_v15.hive,ACTIVE,int_le,1,3,angka 4-8 byte pendek: kemunculan di byte hive tidak spesifik
+REG-N-006,[nr]-01-1_v15.hive,ACTIVE,dword_be,1,4,angka 4-8 byte pendek: kemunculan di byte hive tidak spesifik
+REG-N-007,[nr]-01-1_v15.hive,ACTIVE,utf16,1,1,
+REG-N-008,[nr]-01-1_v15.hive,ACTIVE,utf16_multi,1,1,
+REG-N-009,[nr]-01-1_v15.hive,ACTIVE,bytes,1,1,
+REG-N-010,[nr]-01-1_v15.hive,ACTIVE,bytes,1,1,
+REG-N-011,[nr]-01-1_v15.hive,ACTIVE,bytes,1,1,
+REG-N-012,[nr]-01-1_v15.hive,ACTIVE,int_le,1,1,angka 4-8 byte pendek: kemunculan di byte hive tidak spesifik
+REG-N-013,[nr]-02-1_v15.hive,ACTIVE,bytes,1,79,
+REG-N-014,[nr]-02-1_v15.hive,ACTIVE,bytes,1,5,
+REG-N-015,[nr]-02-1_v15.hive,ACTIVE,bytes,1,6,
+REG-N-016,[nr]-02-1_v15.hive,ACTIVE,bytes,1,48,
+REG-N-017,[nr]-02-1_v15.hive,ACTIVE,bytes,1,5,
+REG-N-018,[nr]-07-1_v15.hive,ACTIVE,utf16,1,1,
+REG-N-019,[nr]-07-1_v15.hive,ACTIVE,utf16,1,1,
+REG-N-020,[nr]-07-1_v15.hive,ACTIVE,utf16,1,1,
+REG-N-021,[nr]-07-1_v15.hive,ACTIVE,utf16,1,1,
+REG-N-022,[nr]-07-1_v15.hive,ACTIVE,utf16,1,1,
+REG-D-003,[nrd]-01-1_v15.hive,ACTIVE,bytes,1,2310,
+REG-D-004,[nrd]-01-1_v15.hive,ACTIVE,bytes,1,91,
+REG-D-005,[nrd]-01-1_v15.hive,ACTIVE,utf16,1,1,
+REG-D-006,[nrd]-04-1_v15.hive,DELETED,utf16,1,1,
+REG-D-007,[nrd]-04-1_v15.hive,ACTIVE,bytes,1,1,
+REG-D-008,[nrd]-04-1_v15.hive,ACTIVE,utf16,1,1,
+REG-D-009,[nrd]-04-1_v15.hive,ACTIVE,int_le,1,7,angka 4-8 byte pendek: kemunculan di byte hive tidak spesifik
+REG-D-010,[nrd]-04-1_v15.hive,ACTIVE,utf16,1,1,
+REG-D-011,[nrd]-08-1_v15.hive,MODIFIED,utf16,1,1,
+REG-D-012,[nrd]-08-1_v15.hive,MODIFIED,bytes,1,1,
+REG-D-013,[nrd]-08-1_v15.hive,ACTIVE,utf16,1,1,
+REG-D-014,[nrd]-08-1_v15.hive,ACTIVE,dword_be,1,7,angka 4-8 byte pendek: kemunculan di byte hive tidak spesifik
+REG-D-015,[nrd]-08-1_v15.hive,ACTIVE,utf16,1,1,
+REG-D-016,[nrd]-14-1_v15.hive,ACTIVE,bytes,1,1,
+REG-D-017,[nrd]-14-1_v15.hive,ACTIVE,utf16,1,1,
+REG-D-018,[nrd]-14-1_v15.hive,ACTIVE,bytes,1,2304,
+REG-D-019,[nrd]-01-1_v15.hive,ACTIVE,bytes,1,5,
+REG-D-020,[nrd]-01-1_v15.hive,ACTIVE,bytes,1,5,
+REG-C-005,[cr]-01_v15.hive,ACTIVE,bytes,1,1,
+REG-M-002,[mr]-01.(1)_v15.hive,ACTIVE,utf16,1,1,
+REG-M-003,[mr]-01.(1)_v15.hive,ACTIVE,int_le,1,5,angka 4-8 byte pendek: kemunculan di byte hive tidak spesifik
+REG-M-007,[mr]-06.(1)_v15.hive,ACTIVE,bytes,1,1,
+REG-M-008,[mr]-06.(1)_v15.hive,ACTIVE,int_le,1,5,angka 4-8 byte pendek: kemunculan di byte hive tidak spesifik
+REG-M-009,[mr]-06.(1)_v15.hive,ACTIVE,bytes,1,2300,
+REG-M-010,[mr]-06.(1)_v15.hive,ACTIVE,utf16,1,1,
