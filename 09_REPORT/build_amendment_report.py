@@ -378,8 +378,7 @@ def build():
         "sudah ada sejak v1 dan tidak diubah agar pemilihan artifact tetap sama.",
         "Hash v1 baru dicatat pada amandemen ini. Integritasnya dibuktikan lewat commit Git d12257a dan salinan "
         "Drive Week 2 yang isinya identik.",
-        "Draft mini-paper (09_REPORT/MINI_PAPER_DRAFT.md) masih memakai angka dan klaim v1. Draft itu perlu "
-        "diperbarui memakai hasil v2 dan bagian 6 laporan ini.",
+        "Mini-paper kelompok memakai hasil v2 sebagai angka utama dan melaporkan hasil v1 sebagai pembanding.",
     ])
     return story
 

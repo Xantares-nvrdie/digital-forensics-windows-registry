@@ -55,3 +55,8 @@ Thumbs.db
 *.temp
 *.bak
 scratch/
+# ==========================================
+# 6. Laporan Markdown (tidak dipublikasikan)
+# ==========================================
+# Laporan progres mingguan dan draft paper disimpan lokal / di Drive.
+09_REPORT/*.md
